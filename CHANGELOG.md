@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4
+- Solve bug tidak ditemukan titik awal charging
+
 ## v1.2
 - Update Calculation Start & End Charging Profile
 - Auto Update New Version Popup
