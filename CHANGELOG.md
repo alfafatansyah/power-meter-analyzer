@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.5
+- Solve bug tidak ditemukan titik akhir charging saat lampu mati
+- add MAX data
+- update copy clipboard add MAX data
+- update copy clipboard for Fig description
+- splash loading application
+- new icon
+- window app center first open
+
 ## v1.4
 - Solve bug tidak ditemukan titik awal charging
 
